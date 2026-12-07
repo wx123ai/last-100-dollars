@@ -30,6 +30,9 @@ def main() -> int:
     if written != ENTRY:
         print("output differs from entry", file=sys.stderr)
         return 1
+    if output_path.read_bytes() != ENTRY.encode("utf-8"):
+        print("output bytes differ from entry", file=sys.stderr)
+        return 1
     return 0
 
 

@@ -28,6 +28,15 @@ not only white space.
 - Environment: Python 3.12.3 (target is Python 3.13; code uses nothing
   version-specific).
 
+## Revision (thinking_revised)
+
+- main.py revised in a second pass: after the text round-trip check, also
+  verify the written bytes equal `ENTRY.encode("utf-8")`.
+- Re-tested twice (`MAKEFUN_OUTPUT_DIR=/tmp/l100c` and `/tmp/l100d`):
+  byte-identical, SHA-256 unchanged:
+  d2341a9287df1157d320d07bb7e73912bd4c72d44967a5a7c25b380e3de6f9b9
+  (118 chars, 120 bytes).
+
 ## Kit
 
 Downloaded from https://make.fun/c/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574/kit
